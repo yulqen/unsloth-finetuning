@@ -1,0 +1,9 @@
+[project]
+name = "unsloth-env"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipywidgets>=8.1.8",
+    "jupyterlab>=4.4.10",
+    "unsloth>=2025.10.12",
+]
